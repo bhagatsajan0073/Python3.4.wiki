@@ -89,3 +89,8 @@
        personalInfo=('sajan','bhagat',22)
        personalInfo=tuple(sorted('sajan','bhagat',22))
        print(personalInfo)
+
+  g) length of tuple or size of tuple 
+     
+     personalInfo=('sajan','bhagat',22)
+     print(len(personalInfo))
