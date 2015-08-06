@@ -6,14 +6,15 @@ def function(par1,par2):
     instruction comes here
     return value
 #+END_EXAMPLE
+
 e.g,
+#+BEGIN_EXAMPLE
 // function to calculate a^b using recursion in Python
 def power(a,b):
     if(b==0):
        return 1
     else:
        return a*power(a,b-1)
-
 p=power(5,2)
 print(p)
-
+#+END_EXAMPLE
