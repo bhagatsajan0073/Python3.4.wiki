@@ -33,5 +33,22 @@
       # A-Z comes before a-z while sorting i.e ['bhagat','sajan','Python'].sort()
         gives the result ['Python','bhagat','sajan']
 
+
+2. tuple is the another data-structure in the python
+   identified by the ()
+
+   t=('sajan','kumar','bhagat')
+    
+   if tuple t contains only single element then must to use , after element in-order to access it 
+   for e.g
+   t=('sajan',)
+
+   when tuple contains more then one elements , is not needed as shown above in tuple t.
+
+   a) accessing the elements of tuple 
+      print(t[2])
+   b) 
+    
+
    
       
