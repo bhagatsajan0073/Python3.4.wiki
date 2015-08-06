@@ -77,6 +77,6 @@ Enter Your Age 22
    c) Nested Loops
 #+BEGIN_EXAMPLE
    for items in range(0,10):
-   for item in range(items,10):
-     print(item)
+     for item in range(items,10):
+       print(item)
 #+END_EXAMPLE
