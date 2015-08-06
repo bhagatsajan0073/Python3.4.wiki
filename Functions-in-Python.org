@@ -1,12 +1,11 @@
 as other programming age Python also have the function 
 
-#+BEGIN_QUOTE
 syntax:
-
+#+BEGIN_EXAMPLE
 def function(par1,par2):
     instruction comes here
     return value
-
+#+END_EXAMPLE
 e.g,
 // function to calculate a^b using recursion in Python
 def power(a,b):
@@ -18,4 +17,3 @@ def power(a,b):
 p=power(5,2)
 print(p)
 
-#+END_QUOTE
