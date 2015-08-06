@@ -15,6 +15,27 @@ def power(a,b):
        return 1
     else:
        return a*power(a,b-1)
+
 p=power(5,2)
 print(p)
+#+END_EXAMPLE
+
+
+We can call other function inside a function
+
+e.g
+#+BEGIN_EXAMPLE
+
+def GetName():
+    return input("Enter Your Name")
+
+def GetAge():
+    return input("Enter Your Age")
+
+def retInfo():
+    t=(GetName(),GetAge())
+    print(t)
+
+retInfo()
+
 #+END_EXAMPLE
