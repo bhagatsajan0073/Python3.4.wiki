@@ -27,4 +27,11 @@
       eg.
       l.sort();        # sorts the list in alphabetical order
       l.reverse();     # sorts the list to reverse order
+
+
+      * point to note 
+      # A-Z comes before a-z while sorting i.e ['bhagat','sajan','Python'].sort()
+        gives the result ['Python','bhagat','sajan']
+
+   
       
