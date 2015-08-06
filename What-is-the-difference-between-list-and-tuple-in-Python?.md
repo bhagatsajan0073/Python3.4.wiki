@@ -1,25 +1,32 @@
 To put it lightly, tuples are lists which can't be edited. Once you create a tuple, you cannot edit it, it is immutable. Lists on the other hand are mutable, you can edit them, they work like the array object in JavaScript or PHP. You can add items, delete items from a list; but you can't do that to a tuple, tuples have a fixed size.
 
+
 Here is an example demonstrating the mutable nature of lists in Python.
->>> animals = ['cat', 'dog']
->>> animals
+animals = ['cat', 'dog']
+animals
 ['cat', 'dog']
->>> animals.append('mat')
->>> animals
+
+
+animals.append('mat')
+animals
 ['cat', 'dog', 'mat']
->>> animals[2] = 'bat'
->>> animals
+
+
+animals[2] = 'bat'
+animals
 ['cat', 'dog', 'bat']
 
 
 
 An example showing the immutable nature of tuples in Python.
->>> point = (3,7)
->>> point
+point = (3,7)
+point
 (3, 7)
->>> point[1]
+
+
+point[1]
 7
->>> point[1] = 4
+point[1] = 4
 
 Traceback (most recent call last):
   File "", line 1, in 
