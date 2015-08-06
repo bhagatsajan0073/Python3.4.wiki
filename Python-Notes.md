@@ -66,6 +66,11 @@
         personalInfo=personalInfo+('sector 22 guraon','Haryana',122015)
         print(personalInfo)
     
+    d) Converting between tuples and list
+       l=[1,2,3,4,5,6,7]
+       t=tuple(l)
+       print(t)         #  (1,2,3,4,5,6,7)  converted to tuple 
+       print(list(t))   #  [1,2,3,4,5,6,7]  converted to list again
 
    
       
