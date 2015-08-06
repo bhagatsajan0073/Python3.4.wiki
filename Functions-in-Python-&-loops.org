@@ -1,3 +1,4 @@
+1> Functions
 as other programming age Python also have the function 
 
 syntax:
@@ -50,3 +51,26 @@ Enter Your Age 22
 ('sajan kumar bhagat', '22')
 
 #+END_QUOTE
+
+
+2> Loops 
+   (for , while , Nested Loops)
+
+   a) for loops
+#+BEGIN_EXAMPLE
+    l=[1,2,3,4,5,6,7,7,8,7]
+    for items in l:
+       print(items)
+
+    for items in range(20,30):
+       print(items)
+
+#+END_EXAMPLE
+   b) While loops
+#+BEGIN_EXAMPLE
+
+    while(int(input("please enter an integer value"))):
+       print('true')
+       print('Next time enter 0 to exit')
+
+#+END_EXAMPLE 
