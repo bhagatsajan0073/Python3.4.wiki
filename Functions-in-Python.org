@@ -39,3 +39,10 @@ def retInfo():
 retInfo()
 
 #+END_EXAMPLE
+
+output of above program is 
+#+BEGIN_QUOTE
+Enter Your Name sajan kumar bhagat
+Enter Your Age 22
+('sajan kumar bhagat', '22')
+#+END_QUOTE
