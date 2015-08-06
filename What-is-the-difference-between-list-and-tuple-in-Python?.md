@@ -25,7 +25,9 @@ point
 
 
 point[1]
-7
+
+>>> 7
+
 point[1] = 4
 
 Traceback (most recent call last):
