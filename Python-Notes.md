@@ -61,7 +61,10 @@
          print(age)
          print(sex)
 
-
+    c) Append to a tuple in Python
+       
+        personalInfo=personalInfo+('sector 22 guraon','Haryana',122015)
+        print(personalInfo)
     
 
    
