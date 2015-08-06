@@ -94,3 +94,29 @@
      
      personalInfo=('sajan','bhagat',22)
      print(len(personalInfo))
+
+
+3> Dictionary 
+    
+    A dictionary can be thought of as an unordered set of key: value pairs. 
+    A pair of braces creates an  empty dictionary: {}.  
+    Each element can maps to a certain value.  An integer or string can be used for the index.   
+    Dictonaries do not have an order. Let us make a simple dictionary:
+
+      dicAlias={} # aliasis dictionar 
+      dicAlias["ls"]="ls -ltr"
+      dicAlias["p"]="print"
+      dicAlias["e"]="echo"
+      dicAlias["cls"]="clear"
+
+    a) Accessing the dictionary value by key
+     
+      print(dicAlias)   # {'e': 'echo', 'ls': 'ls -ltr', 'p': 'print', 'cls': 'clear'}
+      print(dicAlias["ls"]) # 'ls -ltr'
+      print(dicAlias["p"]) # 'print'
+      print(dicAlias["cls"]) # 'clear'
+
+
+
+
+       
