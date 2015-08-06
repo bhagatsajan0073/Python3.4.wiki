@@ -53,14 +53,13 @@
       If you want to assign multiple variables at once, you can use tuples:
       
       for e.g.
-#+BEGIN_EXAMPLE
          personalInfo=('sajan','bhagat',22,'male')
          fname,lname,age,sex=personalInfo 
          print(fname)
          print(lname)
          print(age)
          print(sex)
-#+END_EXAMPLE
+
     c) Append to a tuple in Python
        
         personalInfo=personalInfo+('sector 22 guraon','Haryana',122015)
