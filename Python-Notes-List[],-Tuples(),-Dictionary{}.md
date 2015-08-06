@@ -116,7 +116,42 @@
       print(dicAlias["p"]) # 'print'
       print(dicAlias["cls"]) # 'clear'
 
+   b) Manipulating the dictionary
 
+      dic={}
+      dic["name"]="sajan"
+      dic["age"]="22"
+      dic["sex"]="male"
+      dic["address"]="sector 22B Gurgaon"
+      dic["city"]="delhi"
+      print('initial dictionary')
+      print(dic)
+      print('add key value pair')
+      k=input('enter key')
+      v=input('enter value')
+      dic[k]=v
+      print('modified dictionay')
+      print(dic)
+      print('delete key value pair city')
+      del dic["city"]
+      print('modified dictionay')
+      print(dic)
+      print('modified dictionay value for name key')
+      dic["name"]="sajan kumar bhagat"                
+      print(dic)
 
+      output of above is as follow 
+      initial dictionary
+      {'address': 'sector 22B Gurgaon', 'sex': 'male', 'age': '22', 'city': 'delhi', 'name': 'sajan'}
+      add key value pair
+      enter key city 
+      enter value delhi
+      modified dictionay
+      {'address': 'sector 22B Gurgaon', 'sex': 'male', 'age': '22', 'city': 'delhi', 'name': 'sajan'}
+      delete key value pair city
+      modified dictionay
+      {'address': 'sector 22B Gurgaon', 'sex': 'male', 'age': '22', 'name': 'sajan'}
+      modified dictionay value for name key
+      {'address': 'sector 22B Gurgaon', 'sex': 'male', 'age': '22', 'name': 'sajan kumar bhagat'}
 
        
