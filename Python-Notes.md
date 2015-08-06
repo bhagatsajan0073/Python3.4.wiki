@@ -34,7 +34,9 @@
         gives the result ['Python','bhagat','sajan']
 
 
-2. tuple is the another data-structure in the python
+2. The tuple data structure is used to store a group of data.  
+   The elements in this group are separated by a comma. Once created, the values of a tuple cannot change
+
    identified by the ()
 
    t=('sajan','kumar','bhagat')
@@ -47,7 +49,19 @@
 
    a) accessing the elements of tuple 
       print(t[2])
-   b) 
+   b) Assignment 
+      If you want to assign multiple variables at once, you can use tuples:
+      
+      for e.g.
+
+         personalInfo=('sajan','bhagat',22,'male')
+         fname,lname,age,sex=personalInfo 
+         print(fname)
+         print(lname)
+         print(age)
+         print(sex)
+
+
     
 
    
