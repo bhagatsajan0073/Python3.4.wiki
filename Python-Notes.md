@@ -73,4 +73,19 @@
        print(list(t))   #  [1,2,3,4,5,6,7]  converted to list again
 
    
-      
+    e) converting tuple to string  
+       If your tuple contains only strings (text) you can use:
+
+       personalInfo=('sajan','bhagat',22)
+       str=''.join(personalInfo)
+       print(str)   # sajan bhagat 22
+       
+   f) sort a tuple 
+      tuple does not have a sort method like list but it can be sorted using sorted() of python which                     
+      returns a list that can be casted back to tuple by tuple()
+
+      e.g,
+
+       personalInfo=('sajan','bhagat',22)
+       personalInfo=tuple(sorted('sajan','bhagat',22))
+       print(personalInfo)
