@@ -115,7 +115,7 @@ Now Modify the Above program by adding printEmp(self) that call __printEmp(self)
 
 #+END_EXAMPLE
 
-   1) accessing the __phoneNo & __address gives error 
+   a) accessing the __phoneNo & __address gives error 
 
 #+BEGIN_EXAMPLE
    print(self.__phoneNo)
@@ -128,7 +128,7 @@ Now Modify the Above program by adding printEmp(self) that call __printEmp(self)
 
 #+END_EXAMPLE    
 
-   2) but you can assign some value to __phoneNo & __address some value like
+   b) but you can assign some value to __phoneNo & __address some value like
 
 #+BEGIN_EXAMPLE    
       emp.__phoneNo=8285443386                 # no error is shown
