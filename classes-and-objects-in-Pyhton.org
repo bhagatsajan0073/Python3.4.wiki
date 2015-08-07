@@ -137,4 +137,5 @@ Now Modify the Above program by adding printEmp(self) that call __printEmp(self)
       print(self.__address)                    # 'sector 23 gurgaon'
       emp.printEmp()                #  ("sajan kumar bhagat",22,30000,7042073720,'sector 22B gurgaon')
 
+      i.e assigning some value to private variable doesn't update the value of that variable
 #+END_EXAMPLE    
