@@ -127,3 +127,14 @@ Now Modify the Above program by adding printEmp(self) that call __printEmp(self)
    AttributeError: 'employee' object has no attribute '__printEmp'
 
 #+END_EXAMPLE    
+
+   2) but you can assign some value to __phoneNo & __address some value like
+
+#+BEGIN_EXAMPLE    
+      emp.__phoneNo=8285443386                 # no error is shown
+      emp.__address='sector 23 gurgaon'        # no error is shown
+      print(emp.__phoneNo)                     # 8285443386
+      print(self.__address)                    # 'sector 23 gurgaon'
+      emp.printEmp()                #  ("sajan kumar bhagat",22,30000,7042073720,'sector 22B gurgaon')
+
+#+END_EXAMPLE    
