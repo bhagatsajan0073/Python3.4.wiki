@@ -1,4 +1,4 @@
-creating class in python
+1> creating class in python
 
  #+BEGIN_EXAMPLE
   class employee:
@@ -19,3 +19,39 @@ creating class in python
 a) __init__(self) is constructor for the classes in python and it requires self as the obj that call the 
   constructor
 b) class always begin with the class identifier
+
+2> Encapsulation
+
+    In an object oriented python program, you can restrict access to methods and variables. This can  
+    prevent the data from being modified by accident and is known as encapsulation.
+
+   a) Private methods
+      a method that is only accessible inside the class or cannot be called using the object.
+      for e.g in previous example if i append  __ before printEmp(self) or rename printEmp to 
+      __printEmp(self) it will become private function.
+
+ #+BEGIN_EXAMPLE
+  class employee:
+    name=""
+    salary=""
+    age=""
+    def __init__(self,name,age,salary):
+       self.name=name
+       self.salary=salary
+       self.age=age
+    def __printEmp(self):
+       print('(',self.name,',',self.salary,',',self.age,')')
+
+  emp=employee("sajan kumar bhagat",22,30000)
+  emp.__printEmp()
+#+END_EXAMPLE
+
+
+    and following code will produce this error 
+
+#+BEGIN_EXAMPLE
+    Traceback (most recent call last):
+      File "../testScript.py", line 15, in <module>
+        emp.__printEmp()
+    AttributeError: 'employee' object has no attribute '__printEmp'
+#+END_EXAMPLE
