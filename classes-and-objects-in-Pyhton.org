@@ -114,4 +114,16 @@ Now Modify the Above program by adding printEmp(self) that call __printEmp(self)
   emp.printEmp()
 
 #+END_EXAMPLE
-    
+
+   1) accessing the __phoneNo & __address gives error 
+
+#+BEGIN_EXAMPLE
+   print(self.__phoneNo)
+   print(self.__address)
+
+   Traceback (most recent call last):
+     File "../testScript.py", line 26, in <module>
+       emp.__printEmp()
+   AttributeError: 'employee' object has no attribute '__printEmp'
+
+#+END_EXAMPLE    
