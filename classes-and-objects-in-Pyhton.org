@@ -55,3 +55,27 @@ b) class always begin with the class identifier
         emp.__printEmp()
     AttributeError: 'employee' object has no attribute '__printEmp'
 #+END_EXAMPLE
+
+Now Modify the Above program by adding printEmp(self) that call __printEmp(self) in it.
+
+#+BEGIN_EXAMPLE
+
+  class employee:
+    name=""
+    salary=""
+    age=""
+    def __init__(self,name,age,salary):
+       self.name=name
+       self.salary=salary
+       self.age=age
+  
+    def __printEmp(self):
+       print('(',self.name,',',self.salary,',',self.age,')')
+
+    def printEmp(self):
+       self.__printEmp()
+
+  emp=employee("sajan kumar bhagat",22,30000)
+  emp.printEmp()
+
+#+END_EXAMPLE
