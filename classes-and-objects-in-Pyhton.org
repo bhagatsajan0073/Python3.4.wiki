@@ -82,3 +82,36 @@ Now Modify the Above program by adding printEmp(self) that call __printEmp(self)
 
   The private method begins with __ and only be called within the class itself.  It can never be called   
   from outside the class.
+
+
+  b) Private Variables
+     Variables can be private which can be useful on many occasions. Objects can hold crucial data for v   
+     your application and you do not want that data to be changeable from anywhere in the code. An 
+     example:
+
+#+BEGIN_EXAMPLE
+
+  class employee:
+    name=""
+    salary=""
+    age=""
+    __phoneNo=''
+    __address=''
+    def __init__(self,name,age,salary,phoneNo,address):
+       self.name=name
+       self.salary=salary
+       self.age=age
+       self.__phoneNo=phoneNo
+       self.__address=address
+  
+    def __printEmp(self):
+       print('(',self.name,',',self.salary,',',self.age,',',self.__phoneNo,',',self.__address,')')
+
+    def printEmp(self):
+       self.__printEmp()
+
+  emp=employee("sajan kumar bhagat",22,30000,7042073720,'sector 22B gurgaon')
+  emp.printEmp()
+
+#+END_EXAMPLE
+     
