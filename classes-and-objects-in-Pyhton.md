@@ -1,6 +1,6 @@
 creating class in python
 
-#+BEGIN_EXAMPLE
+
   class employee:
     name=""
     salary=""
@@ -15,4 +15,3 @@ creating class in python
   emp=employee("sajan kumar bhagat",22,30000)
   emp.printEmp()
 
-#+END_EXAMPLE
