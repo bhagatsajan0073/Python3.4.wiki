@@ -85,7 +85,7 @@ Now Modify the Above program by adding printEmp(self) that call __printEmp(self)
 
 
   b) Private Variables
-     Variables can be private which can be useful on many occasions. Objects can hold crucial data for v   
+     Variables can be private which can be useful on many occasions. Objects can hold crucial data for   
      your application and you do not want that data to be changeable from anywhere in the code. An 
      example:
 
