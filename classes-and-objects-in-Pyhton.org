@@ -79,3 +79,6 @@ Now Modify the Above program by adding printEmp(self) that call __printEmp(self)
   emp.printEmp()
 
 #+END_EXAMPLE
+
+  The private method begins with __ and only be called within the class itself.  It can never be called   
+  from outside the class.
