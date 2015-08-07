@@ -18,3 +18,4 @@ creating class in python
 
 a) __init__(self) is constructor for the classes in python and it requires self as the obj that call the 
   constructor
+b) class always begin with the class identifier
