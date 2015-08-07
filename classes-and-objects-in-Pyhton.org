@@ -115,3 +115,12 @@ Now Modify the Above program by adding printEmp(self) that call __printEmp(self)
 
 #+END_EXAMPLE
      
+     a) in above example __address & __phoneNo are two private variables that cannot be called outside 
+        the class employee
+
+        following line of code gives error 
+
+#+BEGIN_EXAMPLE
+        emp.__phoneNo=8285443386
+        emp.__address='sector 23 gurgaon'
+#+END_EXAMPLE
