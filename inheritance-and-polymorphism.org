@@ -1,4 +1,4 @@
-we can inherit properties of one class to other in python
+a> we can inherit properties of one class to other in python
 
 here is an example to do so 
 
@@ -30,4 +30,8 @@ Python has two built-in functions that work with inheritance:
 
 1. isinstance(obj,<class_name>)  # returns true if obj is instance of class class_name
 2. issubclass(sub,sup) # returns true if sub is subclass of sup (super_class)
+
+
+b> Polymorphism
+   ability of an object to take more then form is known as polymorphism
 
