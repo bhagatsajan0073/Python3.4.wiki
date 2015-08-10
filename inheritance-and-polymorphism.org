@@ -1,1 +1,25 @@
-still to come
+we can inherit properties of one class to other in python
+
+here is an example to do so 
+
+#+BEGIN_EXAMPLE
+
+class BaseClass(object):
+    def __init__(self,name,age):
+       self.name=name
+       self.age=age
+       
+class childClass(BaseClass):
+    def __init__(self,name,age,phoneNo,EmailId):
+        super(childClass,self).__init__(name,age)
+        self.phoneNo=phoneNo
+        self.EmailId=EmailId
+
+    def printInfo(self):
+        print("name is %s , age is %d , EmailAddress = %s , PhoneNo = %d" %    
+        (self.name,self.age,self.EmailId,self.phoneNo))
+
+tempObj=childClass('sajan',22,7042073720,'bhagat.sajan0073@gmail.com')
+tempObj.printInfo()
+
+#+END_EXAMPLE
