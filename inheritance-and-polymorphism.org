@@ -26,3 +26,8 @@ tempObj.printInfo()
 
 in above example childClass Constructor call baseClass Constructor by super method that initializes the baseclass variables
 
+Python has two built-in functions that work with inheritance:
+
+1. isinstance(obj,<class_name>)  # returns true if obj is instance of class class_name
+2. issubclass(sub,sup) # returns true if sub is subclass of sup (super_class)
+
