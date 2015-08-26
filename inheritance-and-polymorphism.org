@@ -35,3 +35,23 @@ Python has two built-in functions that work with inheritance:
 b> Polymorphism
    ability of an object to take more then form is known as polymorphism
 
+#+BEGIN_EXAMPLE
+
+class triangle(object):
+    def sides(self):
+	print("Triangle have 3 sides")
+
+class quadrilateral(object):
+    def sides(self):
+        print("quadrilateral have 4 sides")
+
+def sideCount(shape):
+    shape.sides()
+
+obja = triangle();
+objb = quadrilateral();
+
+sideCount(obja)
+sideCount(objb)
+
+#+END_EXAPMLE
