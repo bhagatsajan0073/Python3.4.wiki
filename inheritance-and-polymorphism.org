@@ -57,3 +57,25 @@ sideCount(objb)
 #+END_EXAPMLE
 
 the above code states a very beginner level example from the geometry we know that every geometric shapes  have side count which very from shape to shape. So, Side Count for any geometric shape exhibits polymorphism by taking different number for different shape for triangle it's 3 , quadrilateral is 4 , pentagon it's 5 ... 
+
+There are 2 ways to achieve polymorphism 
+ 
+1.overloading
+2.over-riding
+
+overloading example 
+
+#+BEGIN_EXAMPLE
+
+def show(name, age=""):
+  if(age==""):
+  	print("name is : %s" %name)
+  else:
+	print('name is :%s and age is :%d' %(name,age));
+
+show("Sajan")
+show("sajan",21)
+
+#+END_EXAMPLE
+
+we can't use multiple methods with same name in the python but we can do the job in a single function as i did with providing default values to the parameters.
