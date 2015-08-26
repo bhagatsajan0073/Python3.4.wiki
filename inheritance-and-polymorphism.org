@@ -55,3 +55,5 @@ sideCount(obja)
 sideCount(objb)
 
 #+END_EXAPMLE
+
+the above code states a very beginner level example from the geometry we know that every geometric shapes  have side count which very from shape to shape. So, Side Count for any geometric shape exhibits polymorphism by taking different number for different shape for triangle it's 3 , quadrilateral is 4 , pentagon it's 5 ... 
